@@ -2,7 +2,7 @@
 
 **Senior SDET at [Uniphore](https://www.uniphore.com/)**, Bangalore, India
 
-I build test automation for web, mobile, APIs and data. Before Uniphore, I worked at Swiggy, Informatica and Infosys.
+I own my team's automation framework: its design, its shared components, and the skills that let everyone contribute. The work spans UI and API automation for AI agents. Before Uniphore, I worked at Swiggy, Informatica and Infosys.
 
 [Portfolio](https://rajdakash.github.io) · [LinkedIn](https://www.linkedin.com/in/akash-r-7a422117a/)
 
@@ -10,8 +10,8 @@ I build test automation for web, mobile, APIs and data. Before Uniphore, I worke
 
 | Project | What it shows | Built with |
 |---|---|---|
-| [playwright-store-tests](https://github.com/RAJDAKASH/playwright-store-tests) | End-to-end tests for a working online store, in four browser setups | JavaScript, Playwright |
-| [cypress-data-explorer-tests](https://github.com/RAJDAKASH/cypress-data-explorer-tests) | Checking that a data table and its CSV export match the source data | JavaScript, Cypress |
+| [playwright-store-tests](https://github.com/RAJDAKASH/playwright-store-tests) | A UI framework with a page object, a sign-in fixture and runs in four browser setups | JavaScript, Playwright |
+| [cypress-data-explorer-tests](https://github.com/RAJDAKASH/cypress-data-explorer-tests) | A framework with custom commands that compares the screen with the source data | JavaScript, Cypress |
 | [data-query-tests](https://github.com/RAJDAKASH/data-query-tests) | Checking queries that join a database, a Parquet file and a CSV file | Python, pytest, DuckDB |
 | [cart-api-tests](https://github.com/RAJDAKASH/cart-api-tests) | API tests for bad input, safe retries and parallel requests | Java, Rest Assured, TestNG |
 | [TheEastMart](https://github.com/RAJDAKASH/TheEastMart) | A UI automation framework that estimates whether a failure is a valid defect | Java, Selenium, OpenNLP |
@@ -19,7 +19,9 @@ I build test automation for web, mobile, APIs and data. Before Uniphore, I worke
 ## Experience
 
 **Uniphore**, Senior SDET
-- Automate browser tests in JavaScript with Cypress and Playwright.
+- Own the automation framework, from its design to its upkeep.
+- Create shared components and skills that teammates plug into their own work.
+- Automate AI agents through the UI and the API, using Cypress and Playwright in JavaScript.
 
 **Swiggy**, Senior SDET
 - Owned testing of the cart and order-tracking pages, across the API and the Android and iOS apps.
